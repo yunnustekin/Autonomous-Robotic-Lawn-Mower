@@ -1,0 +1,24 @@
+newmtl bark
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 1 1 1
+map_Kd ../materials/textures/bark.png
+
+newmtl leaf2
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 1 1 1
+map_Kd ../materials/textures/leaves2.png
+
+newmtl leaf
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 1 1 1
+map_Kd ../materials/textures/leaves.png
+

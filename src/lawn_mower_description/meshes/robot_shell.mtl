@@ -1,0 +1,87 @@
+newmtl chassis
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 0.040 0.040 0.045
+
+newmtl yellow
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 0.950 0.720 0.050
+
+newmtl charcoal
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 0.160 0.170 0.180
+
+newmtl decal_top
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 1 1 1
+map_Kd textures/decal_top.png
+
+newmtl decal_strip
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 1 1 1
+map_Kd textures/decal_strip.png
+
+newmtl bin
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 0.180 0.300 0.200
+
+newmtl metal
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 0.600 0.600 0.620
+
+newmtl rubber
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 0.030 0.030 0.030
+
+newmtl led_green
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 0.100 1.000 0.300
+
+newmtl led_amber
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 1.000 0.600 0.050
+
+newmtl estop
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 0.850 0.050 0.050
+
+newmtl decal_rear
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 1 1 1
+map_Kd textures/decal_side.png
+

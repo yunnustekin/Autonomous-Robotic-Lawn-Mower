@@ -1,0 +1,112 @@
+newmtl charcoal
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 0.150 0.160 0.170
+
+newmtl lampglass
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 1.000 0.950 0.800
+
+newmtl wood
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 1 1 1
+map_Kd ../materials/textures/wood.png
+
+newmtl metal
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 0.250 0.260 0.280
+
+newmtl bin_green
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 0.120 0.380 0.180
+
+newmtl wood_dark
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 1 1 1
+map_Kd ../materials/textures/wood.png
+
+newmtl kiosk_wall
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 0.850 0.820 0.750
+
+newmtl roof
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 0.550 0.220 0.150
+
+newmtl kiosk_sign
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 1 1 1
+map_Kd ../materials/textures/kiosk.png
+
+newmtl glass
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 0.350 0.500 0.600
+
+newmtl stone
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 1 1 1
+map_Kd ../materials/textures/stone.png
+
+newmtl water
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 0.250 0.500 0.750
+
+newmtl mulch
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 1 1 1
+map_Kd ../materials/textures/mulch_flowers.png
+
+newmtl wicker
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 1 1 1
+map_Kd ../materials/textures/wood.png
+
+newmtl sign_park
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 1 1 1
+map_Kd ../materials/textures/sign_park.png
+

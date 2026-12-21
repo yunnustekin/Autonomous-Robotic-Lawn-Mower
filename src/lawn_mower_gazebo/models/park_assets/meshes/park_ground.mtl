@@ -1,0 +1,54 @@
+newmtl ground_out
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 0.360 0.420 0.300
+
+newmtl lawn_short
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 1 1 1
+map_Kd ../materials/textures/lawn_short.png
+
+newmtl pavers
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 1 1 1
+map_Kd ../materials/textures/pavers.png
+
+newmtl rubber
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 1 1 1
+map_Kd ../materials/textures/rubber.png
+
+newmtl plaza
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 1 1 1
+map_Kd ../materials/textures/stone.png
+
+newmtl lawn_park
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 1 1 1
+map_Kd ../materials/textures/lawn_park.png
+
+newmtl line
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 0.950 0.950 0.950
+

@@ -1,0 +1,22 @@
+newmtl wood
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 1 1 1
+map_Kd ../materials/textures/wood.png
+
+newmtl roof
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 0.550 0.220 0.150
+
+newmtl door
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 0.300 0.200 0.120
+

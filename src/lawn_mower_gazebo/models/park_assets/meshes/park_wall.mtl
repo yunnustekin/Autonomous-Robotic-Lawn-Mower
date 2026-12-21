@@ -1,0 +1,23 @@
+newmtl stone
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 1 1 1
+map_Kd ../materials/textures/stone.png
+
+newmtl cap
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 0.720 0.700 0.660
+
+newmtl hedge
+Ka 0.3 0.3 0.3
+Ks 0.05 0.05 0.05
+Ns 10
+d 1.0
+Kd 1 1 1
+map_Kd ../materials/textures/leaves2.png
+

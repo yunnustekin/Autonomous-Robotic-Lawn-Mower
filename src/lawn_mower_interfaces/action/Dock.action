@@ -1,0 +1,16 @@
+# Visual docking / undocking request.
+# Goal
+string station            # "charger" or "unloader"
+int32 marker_id           # ArUco id on the station board (DICT_4X4_50)
+float32 target_distance   # camera-to-marker distance at which the robot is docked [m]
+bool undock               # true: drive backwards away from the station instead
+---
+# Result
+bool success
+string message
+---
+# Feedback
+string phase              # SEARCH | ALIGN | APPROACH | FINAL | UNDOCK
+float32 distance          # camera-to-marker distance [m]
+float32 lateral_error     # [m], robot offset from the marker normal
+float32 heading_error     # [rad]

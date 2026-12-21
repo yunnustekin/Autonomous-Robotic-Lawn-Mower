@@ -1,0 +1,26 @@
+# colcon workspace outputs
+build/
+install/
+log/
+.built
+
+# run outputs (CSV, logs, bags, audits)
+results/*
+!results/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# media and archives
+*.mp4
+*.mkv
+*.webm
+*.zip

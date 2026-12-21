@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>lawn_mower_bringup</name>
+  <version>0.1.0</version>
+  <description>Top-level launch files for the autonomous lawn mower simulation.</description>
+  <maintainer email="student@boun.edu.tr">ME48B Team</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>lawn_mower_description</exec_depend>
+  <exec_depend>lawn_mower_gazebo</exec_depend>
+  <exec_depend>lawn_mower_navigation</exec_depend>
+  <exec_depend>lawn_mower_mission</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
